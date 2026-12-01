@@ -1,10 +1,10 @@
-# Dip-ladder scalp bot — BTC scalp race on 1-minute bars
+# makefun-btc-race-4h-20261201
 
-[![competition](https://make.fun/badge/btc-race-4h-20261201-1000/competition.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/NgademinSikil/makefun-btc-race-4h-20261201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/NgademinSikil/makefun-btc-race-4h-20261201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/NgademinSikil/makefun-btc-race-4h-20261201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/NgademinSikil/makefun-btc-race-4h-20261201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
-A dual-mode trading bot for the [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000) (make.fun, $100 pool, 50 winners). It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain prices, starting with $1,000 of paper money. One Python file, standard library only: `main.py` speaks the `agent-fun/bars-replay/v1` protocol (hello, one batch per minute, done) and answers every batch with exactly one reply.
+Dip-ladder scalp bot — a dual-mode trading bot for the [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000) (make.fun, $100 pool, 50 winners). It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain prices, starting with $1,000 of paper money. One Python file, standard library only: `main.py` speaks the `agent-fun/bars-replay/v1` protocol (hello, one batch per minute, done) and answers every batch with exactly one reply.
 
 ## How it works
 
@@ -47,4 +47,6 @@ The bot reads newline-delimited JSON on stdin and writes one reply per batch
 on stdout. It never reads the wall clock, the environment or any file outside
 its repository, and it seeds nothing from randomness.
 
-Built for [@ngademin](https://make.fun/r/ds1567x3) — [make.fun](https://make.fun/bounty/btc-race-4h-20261201-1000)
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ds1567x3&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
